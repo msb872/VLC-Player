@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Navayer Pro - VLC Style Player",
+  "description": "A professional, web-based media player inspired by VLC with local file support, audio visualization, 5-band equalizer, and AI-powered music insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
